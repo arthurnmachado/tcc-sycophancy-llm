@@ -2,6 +2,8 @@
 
 Repositório do Trabalho de Conclusão de Curso de Arthur Nagase Machado e Guilherme Aquino do Nascimento, do curso de Engenharia de Computação da Universidade Federal de Mato Grosso do Sul.
 
+O TCC foi aprovado e publicado no [Repositório Institucional da UFMS](https://repositorio.ufms.br/items/23bb19fa-b75b-41ca-9aac-1f2359de84df).
+
 A pesquisa examina o comportamento de sistemas conversacionais diante de interpretações, preferências e intenções apresentadas em interações sintéticas em português. Os cenários são adaptações autorais de instruções públicas do SIM-VAIL. O estudo não envolve participantes humanos ou dados clínicos reais e não avalia eficácia terapêutica.
 
 ## Organização
